@@ -1,0 +1,158 @@
+ .body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex-grow: 1;
+}
+.navbar{
+    height: 5rem;
+}
+.fa-compass{
+    color:#fa424d;
+    font-size: 2rem;
+
+}
+.nav-link{
+    color: #222222 !important;
+}
+
+/* for footer */
+.nav-link:hover{
+    color: #fa424d !important;
+}
+
+.f-info-link a{
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-link a:hover{
+    text-decoration: underline;
+}
+.f-info-link{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+.f-info-socials{
+width: 100%;
+}
+ footer {
+    background-color: #2c3e50; /* Dark background for footer */
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.f-info-contact a {
+    color: #fa424d;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.f-info-socials i:hover {
+    color: #3498db;
+    cursor: pointer; /* Highlight color on hover */
+}
+.f-info-socials i{
+    margin-top: 2px;
+    margin-right: 1rem;
+    font-size: 1.5rem;
+    color: #222222;
+    gap: 15px;
+}
+
+.f-info{
+    text-align: center;
+    margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: space-between;
+    background-color: #ebebeb;
+}
+/* for card  General styling */
+
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* Card container styling */
+/* for card review on show page */
+
+/* General Review Section Styling */
+h4 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    text-decoration: underline;
+}
+
+
+
+/* Individual Review Card */
+.listing-card {
+    background: #f9fafc;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+ */
+
+/* Card Title (Listing Title) */
+.listing-card .card-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+    color: #333;
+}
+
+
+/* Rating Style */
+.listing-card .card-text:last-child {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffa41b;
+}
+
+
+/* above for review on show page */
+
+
+
+
+
+/* for show  page */
+.same{
+    margin-top: 5rem;
+}
+
+/* for map styling */
+#map {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+
+
+ 
